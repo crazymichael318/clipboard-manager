@@ -1,6 +1,4 @@
-# clipboard-manager
-Simple clipboard manager
-
+```python
 import tkinter as tk
 import json
 import pyperclip
@@ -58,4 +56,5 @@ copy_btn = tk.Button(root, text="Copy Selected", command=copy_selected)
 copy_btn.pack(pady=5)
 
 refresh_list()
-root.mainloop()
+root.mainloop()  
+```
